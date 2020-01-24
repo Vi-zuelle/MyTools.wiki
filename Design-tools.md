@@ -17,3 +17,24 @@ Accessibility Insights for Web helps developers quickly find and fix accessibili
 Allow to export reports with the ‘passes’ and ‘fails’.
 https://chrome.google.com/webstore/detail/accessibility-insights-fo/pbjjkligggfmakdaogkfomddhfmpjeni?hl=en
 
+
+## UX/UI DESIGN
+## CONTENT STRATEGY
+
+### Whimsical
+The Visual Workspace. Communicate visually at the speed of thought.
+https://whimsical.com/
+
+### Figma
+Figma helps teams create, test, and ship better designs from start to finish.
+https://www.figma.com/
+
+### Sketch
+Create, prototype, collaborate and turn your ideas into incredible products with the definitive platform for digital design.
+https://www.sketch.com/
+
+### Optimalworkshop
+We've created a suite of usability tools that help improve your website navigation, define information architecture, understand first-clicks, capture qualitative research, and more.
+Run fast and affordable user research
+Quickly set up and iterate studies as you learn.
+https://www.optimalworkshop.com/
