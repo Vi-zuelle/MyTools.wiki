@@ -4,15 +4,15 @@
 <br>
 <br>
 
-## Understand the basics - Get started
+### Understand the basics - Get started
 https://developers.google.com/search/docs/guides/get-started#check-your-links
 <br>
 <br>
-## Google search code references 
+### Google search code references 
 https://developers.google.com/search/reference/overview
 <br>
 <br>
-## Google guidelines
+### Google guidelines
 https://developers.google.com/search/docs/guides/sd-policies
 
 . breadcrump : define what we see from the URL. We can use emojis. Position 1 start with the domain <br>
@@ -28,23 +28,23 @@ https://developers.google.com/search/docs/guides/sd-policies
 . Recipe: only ones displaying the vignette with YT videos <br>
 <br>
 <br>
-## Test the structured data of a website
+### Test the structured data of a website
 1. https://search.google.com/structured-data/testing-tool
 2. https://search.google.com/test/rich-results
 <br>
 <br>
 
-## Google codelabs <br>
+### Google codelabs <br>
 https://codelabs.developers.google.com
 <br>
 <br>
 
-## Google tag manager allow to add code without touching the source code of the website <br>
+### Google tag manager allow to add code without touching the source code of the website <br>
 https://tagmanager.google.com/#/home
 <br>
 <br>
 
-## 'Schema.org' has great documentation about the microdata (Google do not use it YET but read it) <br>
+### 'Schema.org' has great documentation about the microdata (Google do not use it YET but read it) <br>
 https://schema.org/docs/gs.html
 
 <br>
