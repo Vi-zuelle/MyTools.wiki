@@ -3,7 +3,8 @@
 ## __Structured data__
 <br>
 <br>
-## Understand the basics / Get started
+
+## Understand the basics - Get started
 https://developers.google.com/search/docs/guides/get-started#check-your-links
 
 
