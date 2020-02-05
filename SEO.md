@@ -2,7 +2,7 @@
 ### _Rank in the organic results_
 ## __Structured data__
 <br>
-How do our website appear in the Google search, and how to enhance it.
+HOW do our website appear in the Google search, and HOW to enhance it.
 <br>
 <br>
 
