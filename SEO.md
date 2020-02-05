@@ -36,10 +36,6 @@ https://developers.google.com/search/docs/guides/sd-policies
 <br>
 <br>
 
-### Google codelabs <br>
-https://codelabs.developers.google.com
-<br>
-<br>
 
 ### Google tag manager allow to add code without touching the source code of the website <br>
 https://tagmanager.google.com/#/home
@@ -48,7 +44,11 @@ https://tagmanager.google.com/#/home
 
 ### 'Schema.org' has great documentation about the microdata (Google do not use it YET but read it) <br>
 https://schema.org/docs/gs.html
+<br>
+<br>
 
+### Google codelabs (diverse tutos) <br>
+https://codelabs.developers.google.com
 <br>
 <br>
 
