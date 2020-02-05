@@ -2,39 +2,49 @@
 ## Rank in the organic results
 ### Structured data
 
+
 ## Understand the basics / Get started
 https://developers.google.com/search/docs/guides/get-started#check-your-links
+
 
 ## Google search code references 
 https://developers.google.com/search/reference/overview
 
+
 ## Google guidelines
 https://developers.google.com/search/docs/guides/sd-policies
-. breadcrump : define what we see from the URL. We can use emojis. Position 1 start with the domain.
-. Q&A : efficient way to get more space on the search result
-. video : YT videos appear in the search result. A good way to have an image display when other results don't
-. Event : Requires dates (ex. exhibitions for Place des Arts)
-. Carousel : several pics we can select, but have to be on our domain (there are ways to trick it though)
-. Product : contains many 
-. Dataset : Array
-. Review : help for the Google authority (the more we have FB likes the better) 
-. Local business : we can geolocalise
-. Product : we can add many info
-. Recipe : only ones displaying the vignette with YT videos
+
+. breadcrump : define what we see from the URL. We can use emojis. Position 1 start with the domain <br>
+. Q&A : efficient way to get more space on the search result <br>
+. video : YT videos appear in the search result. A good way to have an image display when other results don't <br>
+. Event : Requires dates (ex. exhibitions for Place des Arts) <br>
+. Carousel : several pics we can select, but have to be on our domain (there are ways to trick it though) <br>
+. Product : contains many <br>
+. Dataset : Array <br>
+. Review : help for the Google authority (the more we have FB likes the better) <br>
+. Local business : we can geolocalise <br>
+. Product : we can add many info <br>
+. Recipe : only ones displaying the vignette with YT videos <br>
+
 
 ## Test the structured data of a website
 1. https://search.google.com/structured-data/testing-tool
 2. https://search.google.com/test/rich-results
 
+
 ## Google codelabs
 https://codelabs.developers.google.com/
+
 
 ## Google tag manager allow to add code without touching the source code of the website
 https://tagmanager.google.com/#/home
 
+
 ## Schema.org has great documentation about the microdata (Google do not use it YET but read it)
 https://schema.org/docs/gs.html
 
+
+***
 
 
 Note1: when we use structured data for the search engine, Google display only one of our page in the result (but with the structured data).
