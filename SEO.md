@@ -2,13 +2,15 @@
 ### _Rank in the organic results_
 ## __Structured data__
 <br>
+How do our website appear in the Google search, and how to enhance it.
+<br>
 <br>
 
 ### Understand the basics - Get started
 https://developers.google.com/search/docs/guides/get-started#check-your-links
 <br>
 <br>
-### Google search code references 
+### Google search code references overview
 https://developers.google.com/search/reference/overview
 <br>
 <br>
