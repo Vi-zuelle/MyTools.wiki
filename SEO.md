@@ -2,7 +2,8 @@
 ### _Rank in the organic results_
 ## __Structured data__
 <br>
-HOW do our website appear in the Google search, and HOW to enhance it.
+
+> **HOW** do our website appear in the Google search, and **HOW** to enhance it.
 <br>
 <br>
 
@@ -32,8 +33,8 @@ https://developers.google.com/search/docs/guides/sd-policies
 <br>
 ### Test the structured data of a website
 1. https://search.google.com/structured-data/testing-tool
-2. https://search.google.com/test/rich-results
-<br>
+2. https://search.google.com/test/rich-results<br>
+> Allow us to see what code other websites used, and to test our website.<br>
 <br>
 
 
