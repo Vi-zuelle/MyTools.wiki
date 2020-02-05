@@ -53,20 +53,20 @@ https://schema.org/docs/gs.html
 ***
 <br>
 
-Note1: when we use structured data for the search engine, Google display only one of our page in the result (but with the structured data).
+_Note 1 : when we use structured data for the search engine, Google display only one of our page in the result (but with the structured data)._
 
-Note2: on mobile results, more things are displayed
+_Note 2 : on mobile results, more things are displayed_
 
-Note3: each page has its own structured data
+_Note 3 : each page has its own structured data_
 
-Note4: as of Feb 4, 2020 Shopify still uses the old language .RFA (now we can use .json)
+_Note 4 : as of Feb 4, 2020 Shopify still uses the old language .RFA (now we can use .json)_
 
-Note5: in Wordpress there is a rich snippet plugin
+_Note 5 : in Wordpress there is a rich snippet plugin_
 
-Note6: we'd better push once the dev is finished because it will play on the Google authority. If Google judge our website low quality, it will read it less often.
+_Note 6 : we'd better push once the dev is finished because it will play on the Google authority. If Google judge our website low quality, it will read it less often._
 
-Note7: errors in our website decrease the G authority
+_Note 7 : errors in our website decrease the G authority_
 
-Note8: Google business will not be free anymore in 2020-2021 (Google announcement)
+_Note 8 : Google business will not be free anymore in 2020-2021 (Google announcement)_
 
 Note: AT THE END ONLY GOOGLE DECIDE WHAT THEY WILL DISPLAY
