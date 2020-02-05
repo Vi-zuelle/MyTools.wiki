@@ -6,12 +6,12 @@
 
 ## Understand the basics - Get started
 https://developers.google.com/search/docs/guides/get-started#check-your-links
-
-
+<br>
+<br>
 ## Google search code references 
 https://developers.google.com/search/reference/overview
-
-
+<br>
+<br>
 ## Google guidelines
 https://developers.google.com/search/docs/guides/sd-policies
 
@@ -25,28 +25,33 @@ https://developers.google.com/search/docs/guides/sd-policies
 . Review : help for the Google authority (the more we have FB likes the better) <br>
 . Local business : we can geolocalise <br>
 . Product : we can add many info <br>
-. Recipe : only ones displaying the vignette with YT videos <br>
-
-
+. Recipe: only ones displaying the vignette with YT videos <br>
+<br>
+<br>
 ## Test the structured data of a website
 1. https://search.google.com/structured-data/testing-tool
 2. https://search.google.com/test/rich-results
+<br>
+<br>
 
+## Google codelabs <br>
+https://codelabs.developers.google.com
+<br>
+<br>
 
-## Google codelabs
-https://codelabs.developers.google.com/
-
-
-## Google tag manager allow to add code without touching the source code of the website
+## Google tag manager allow to add code without touching the source code of the website <br>
 https://tagmanager.google.com/#/home
+<br>
+<br>
 
-
-## Schema.org has great documentation about the microdata (Google do not use it YET but read it)
+## 'Schema.org' has great documentation about the microdata (Google do not use it YET but read it) <br>
 https://schema.org/docs/gs.html
 
+<br>
+<br>
 
 ***
-
+<br>
 
 Note1: when we use structured data for the search engine, Google display only one of our page in the result (but with the structured data).
 
