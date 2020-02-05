@@ -14,7 +14,7 @@ https://developers.google.com/search/docs/guides/get-started#check-your-links
 https://developers.google.com/search/reference/overview
 <br>
 <br>
-### Google guidelines
+### Google guidelines (give the code to insert)
 https://developers.google.com/search/docs/guides/sd-policies
 
 . breadcrump : define what we see from the URL. We can use emojis. Position 1 start with the domain <br>
