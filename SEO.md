@@ -1,8 +1,8 @@
-# SEO for Google
-## Rank in the organic results
-### Structured data
-
-
+# SEO (Google)
+### _Rank in the organic results_
+## __Structured data__
+<br>
+<br>
 ## Understand the basics / Get started
 https://developers.google.com/search/docs/guides/get-started#check-your-links
 
